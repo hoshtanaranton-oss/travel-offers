@@ -1,0 +1,17 @@
+target/
+out/
+bin/
+
+# Derby database and log, if created outside target/
+travelDB/
+derby.log
+
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
